@@ -277,10 +277,10 @@ Hibernate is not the only ORM tool in the market. There are others like **TopLin
 │  (Standard interfaces: persist, merge, etc.) │
 └──────────┬──────────┬──────────┬─────────────┘
            │          │          │
-     ┌─────▼──┐  ┌────▼───┐  ┌──▼────────┐
+     ┌─────▼───┐  ┌───▼────┐  ┌──▼────────┐
      │Hibernate│  │TopLink │  │EclipseLink│
      │  (impl) │  │ (impl) │  │  (impl)   │
-     └────────┘  └────────┘  └───────────┘
+     └─────────┘  └────────┘  └───────────┘
 ```
 
 Most ORM tools now follow JPA standards — including Hibernate. The `persist()` method we're using is part of this JPA standard.
